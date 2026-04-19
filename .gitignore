@@ -1,0 +1,29 @@
+# Python Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Project Data (Crucial to ignore so you don't break GitHub's file limit)
+data/
+*.tif
+*.png
+*.jpg
+*.jpeg
+
+# PyTorch Model Weights
+*.pth
+*.pt
+*.ckpt
+runs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
